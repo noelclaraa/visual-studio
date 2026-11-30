@@ -2,7 +2,8 @@
 <html lang="fr">
 <head>
 
-  <!-- liens pour la typographie, titre du site -->
+  <!-- liens pour la typographie, titre du site et rel c'est pour lier le lien au sitge, pour que les typographies
+   soient mises sur le site et pour lier le code style css au site -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Excusator – Le générateur d'excuses</title>
@@ -20,7 +21,7 @@
 
     <!-- ce qu'il y a écrit dans la première section -->
     <h1>Excusator</h1>
-    <p class="intro">Une situation embarrassante ? Choisis ta catégorie et génère une excuse en un clic.</p>
+    <p class="intro">Une situation qui te casse les pieds ? Choisis ta catégorie et génère une excuse en un clic.</p>
   </header>
 
   <!-- "bloc" principal, ce qu'il y a écrit dedans -->
@@ -30,7 +31,7 @@
       <div id="grille"></div>
     </section>
 
-    <!-- p c'est ce qu'il y a écrit dans un paragraphe, strong c'est mettre en avant un texte acr il est important -->
+    <!-- p c'est ce qu'il y a écrit dans un paragraphe, strong c'est mettre en avant un texte car il est important -->
     <section class="bloc" id="generateur">
       <h2>2. Génère ton excuse</h2>
       <p class="categorie-active">Catégorie : <strong id="nom-categorie"></strong></p>
@@ -42,13 +43,13 @@
       </div>
       <label class="complet">
         <input type="checkbox" id="complet">
-        Écrire un message complet (Salut… / signature)
+        Écrire un message complet (Salut… / Comment tu t'appelles en gros)
       </label>
 
       <!-- ce qu'il y a écrit dans les endroits sur lesquels on peut cliquer dessus, ajout d'émojis -->
       <div class="modes">
         <button type="button" class="mode actif" id="btn-serieuse">😇 Crédible</button>
-        <button type="button" class="mode" id="btn-delirante">🤪 Délirante</button>
+        <button type="button" class="mode" id="btn-delirante">🤪 Délirante mais humour claude donc bon</button>
       </div>
 
       <div class="bulle" id="bulle">Clique sur « Générer »</div>
@@ -57,7 +58,8 @@
         <span>Indice de crédibilité : <strong id="pourcentage">--</strong>%</span>
         <div class="jauge"><div class="jauge-remplissage" id="jauge"></div></div>
       </div>
-
+<!-- button c'est qu'il y aura un endroit où on pourra cliquer dessus et le bloc définit lequel de ces boutons est celui qui est le plus
+ mis en avant comparé aux autres et à côté il y a écrit ce qu'il y a écrit dans les boutons sur lesquels on peut cliquer -->
       <div class="actions">
         <button type="button" class="principal" id="btn-generer">✨ Générer une excuse</button>
         <button type="button" class="secondaire" id="btn-liste">📚 Excuse de la liste</button>
@@ -67,16 +69,17 @@
       <p class="note" id="note"></p>
     </section>
 
-    <!-- ce qu'il y a écrit dans le bloc conseils avec paragraphes et blocs de textes -->
+    <!-- là c'est la section des conseils avec les ce qu'il y a écrit dans les headlines (les titres) et les paragraphes avec ce
+     ce qu'il y a écrit en dessous -->
     <section class="bloc" id="conseils">
       <h2>3. Les 6 règles d'or de l'excuse professionnelle</h2>
-      <p class="chapeau">Selon une étude très sérieuse menée auprès de mon canapé, voici les principes fondamentaux à respecter.</p>
+      <p class="chapeau">Selon une étude très sérieuse menée avec chat GPT car claude m'énerve, voici ce qu'il faut respecter pour mener l'entourloupe à bien.</p>
 
       <div class="conseils">
         <article class="conseil">
           <span class="numero">1</span>
           <h3>Anticipe, comme un grand stratège</h3>
-          <p>Les spécialistes recommandent de préparer son excuse au minimum 48 heures à l'avance. Une excuse improvisée est comme un soufflé : elle retombe au moindre regard suspicieux.</p>
+          <p>Les spécialistes recommandent de préparer son excuse au minimum 1501 heures à l'avance. Une excuse improvisée est comme un soufflé : elle retombe au moindre regard suspicieux.</p>
         </article>
 
         <article class="conseil">
@@ -87,20 +90,20 @@
 
         <article class="conseil">
           <span class="numero">3</span>
-          <h3>Ne cligne jamais des yeux (ou presque)</h3>
-          <p>Un regard fixe inspire la confiance. Attention toutefois : après 4 minutes sans cligner, l'effet inverse se produit et ton interlocuteur appellera quelqu'un.</p>
+          <h3>Ne cligne jamais des yeux (conseil pourri c'est claude qui l'a mis bien sûr)</h3>
+          <p>Un regard fixe inspire la confiance. Attention toutefois : après 61 minutes sans cligner, l'effet inverse se produit et ton interlocuteur appellera quelqu'un.</p>
         </article>
 
         <article class="conseil">
           <span class="numero">4</span>
-          <h3>Hydrate-toi avant de t'excuser</h3>
-          <p>Un verre d'eau avant l'annonce est indispensable. Aucune étude ne le prouve, mais cela donne au moins l'air d'une personne organisée, ce qui est déjà un excellent début.</p>
+          <h3>Bon je vais donner un vrai conseil moi vu que Claude galère</h3>
+          <p>Tu dois te convaincre de ton propre mensonge. Ne te dis pas que tu mens à l'autre, TU ES en train de vivre le mensonge, tu VIS cette situation.</p>
         </article>
 
         <article class="conseil">
           <span class="numero">5</span>
-          <h3>Garde un dossier de preuves (imaginaire)</h3>
-          <p>Prévois toujours une pile de documents « très importants » à brandir en cas de doute. Un dossier cartonné vide suffit : personne n'a jamais osé demander à voir l'intérieur d'une chemise à élastiques.</p>
+          <h3>Garde un dossier de preuves (utilise l'IA)</h3>
+          <p>Falsifie des documents, invente des messages, des ordonnances. Pense néanmoins à zoomer pour être certain que l'IA ne se voit pas trop.</p>
         </article>
 
         <article class="conseil">
@@ -110,8 +113,154 @@
         </article>
       </div>
     </section>
+
+<!-- nouvelle section avec le titre et le parapgraphe -->
+    <section class="bloc" id="arbre">
+      <h2>4. 🌳 L'arbre généalogique du mensonge</h2>
+      <p class="chapeau">Pourquoi les gens sont-ils aussi crédules aujourd'hui ? Retour sur l'histoire de l'homme blablabla.</p>
+
+      <div class="arbre-zone">
+        <ul class="arbre">
+          <li>
+            <!-- l'ancêtre, tout en haut de l'arbre -->
+            <div class="noeud racine">
+              <div class="noeud-emoji">🧐</div>
+              <h3>Homo Sceptiquus</h3>
+              <p class="epoque">Il y a 300 000 ans</p>
+              <div class="mini-jauge"><div style="width: 2%;"></div></div>
+              <p class="credulite">Crédulité : 2 %</p>
+              <p class="raison">Il vérifiait tout : il tapait sur sa nourriture avec un bâton avant de la croire comestible (claude se croit drôle mais il ne l'est pas dsl pour ça).</p>
+            </div>
+
+            <ul>
+              <!-- première branche titre, paragraphe, class c'est un peu comme des titres mais en plus petit -->
+              <li>
+                <div class="noeud">
+                  <div class="noeud-emoji">🔥</div>
+                  <h3>Homo Anecdotus</h3>
+                  <p class="epoque">Il y a 40 000 ans</p>
+                  <div class="mini-jauge"><div style="width: 15%;"></div></div>
+                  <p class="credulite">Crédulité : 15 %</p>
+                  <p class="raison">Autour du feu de camp, personne n'osait contredire celui qui tenait le bâton à brochettes.</p>
+                </div>
+
+                <ul>
+                  <li>
+                    <div class="noeud">
+                      <div class="noeud-emoji">🤝</div>
+                      <h3>Homo Marchandus</h3>
+                      <p class="epoque">Il y a 3 000 ans</p>
+                      <div class="mini-jauge"><div style="width: 41%;"></div></div>
+                      <p class="credulite">Crédulité : 41 %</p>
+                      <p class="raison">Invention du « prix d'ami » : plus c'est dit avec un grand sourire, plus on y croit.</p>
+                    </div>
+                  </li>
+
+                  <li>
+                    <div class="noeud">
+                      <div class="noeud-emoji">👑</div>
+                      <h3>Homo Courtisanus</h3>
+                      <p class="epoque">XVIIe siècle</p>
+                      <div class="mini-jauge"><div style="width: 56%;"></div></div>
+                      <p class="credulite">Crédulité : 56 %</p>
+                      <p class="raison">À la cour, contredire le roi faisait perdre la tête. Au sens propre. Croire était plus prudent.</p>
+                    </div>
+
+                    <ul>
+                      <li>
+                        <div class="noeud">
+                          <div class="noeud-emoji">🗣️</div>
+                          <h3>Homo Cousinus</h3>
+                          <p class="epoque">Années 1980</p>
+                          <div class="mini-jauge"><div style="width: 78%;"></div></div>
+                          <p class="credulite">Crédulité : 78 %</p>
+                          <p class="raison">« Un ami d'un ami m'a dit que… » est devenu la source la plus fiable de la famille.</p>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+
+              <!-- là c'est la deuxième branche et avec class on définit ce que sera un texte, une sorte de catégorie dans laquelle
+               il appartient -->
+              <li>
+                <div class="noeud">
+                  <div class="noeud-emoji">🏃</div>
+                  <h3>Homo Pressus</h3>
+                  <p class="epoque">Il y a 8 000 ans</p>
+                  <div class="mini-jauge"><div style="width: 22%;"></div></div>
+                  <p class="credulite">Crédulité : 22 %</p>
+                  <p class="raison">Trop occupé à inventer la roue pour vérifier si son voisin avait vraiment une plus grosse roue.</p>
+                </div>
+
+                <ul>
+                  <li>
+                    <div class="noeud">
+                      <div class="noeud-emoji">📰</div>
+                      <h3>Homo Lecteurus</h3>
+                      <p class="epoque">Vers 1450</p>
+                      <div class="mini-jauge"><div style="width: 63%;"></div></div>
+                      <p class="credulite">Crédulité : 63 %</p>
+                      <p class="raison">Avec l'imprimerie : « c'est écrit, donc c'est vrai ». Personne n'avait prévu qu'on puisse écrire n'importe quoi.</p>
+                    </div>
+
+                    <ul>
+                      <li>
+                        <div class="noeud">
+                          <div class="noeud-emoji">📱</div>
+                          <h3>Homo Connectus</h3>
+                          <p class="epoque">Aujourd'hui</p>
+                          <div class="mini-jauge"><div style="width: 89%;"></div></div>
+                          <p class="credulite">Crédulité : 89 %</p>
+                          <p class="raison">Il lit le titre, jamais l'article, et partage le tout en 3 secondes. C'est aussi le plus sûr de lui.</p>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <div class="noeud">
+                      <div class="noeud-emoji">📺</div>
+                      <h3>Homo Televisus</h3>
+                      <p class="epoque">Années 1960</p>
+                      <div class="mini-jauge"><div style="width: 74%;"></div></div>
+                      <p class="credulite">Crédulité : 74 %</p>
+                      <p class="raison">« Je l'ai vu à la télé » est devenu une preuve scientifique reconnue (par lui-même).</p>
+                    </div>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <!-- trois petits faits complètement inventés sous l'arbre -->
+      <div class="curiosites">
+        <article class="curiosite">
+          <span class="emoji">🐟</span>
+          <h3>Le plus vieux mensonge connu</h3>
+          <p>« Le poisson que j'ai pêché faisait au moins trois mètres. » Vieux d'environ 12 000 ans, il est encore cru par 94 % des pêcheurs.</p>
+        </article>
+
+        <article class="curiosite">
+          <span class="emoji">🧠</span>
+          <h3>L'effet « Je te jure »</h3>
+          <p>Selon le Laboratoire du Canapé, plus quelqu'un répète « je te jure que c'est vrai », plus on a envie de le croire. Personne ne sait pourquoi.</p>
+        </article>
+
+        <article class="curiosite">
+          <span class="emoji">🦖</span>
+          <h3>Le mystère des dinosaures</h3>
+          <p>Les dinosaures ne croyaient à aucun mensonge… et ils ont tous disparu. Coïncidence ? Oui, mais ça fait un bon argument.</p>
+        </article>
+      </div>
+
+      <p class="mention">Arbre, époques et pourcentages 100 % inventés pour rire.</p>
+    </section>
     
-<!-- bloc avec dedans les témoignaes "ils ont testé et approuvé" avec émoji. Chaque bloc est un témoignage avec dans le p l'excuse 
+<!-- bloc avec dedans les témoignaes "ils ont testé et approuvé" avec émoji. Chaque bloc est un témoignage avec dans l'excuse
  qui a été utilisée par la personne qui témoigne -->
     <section class="bloc" id="temoignages">
       <h2>🌟 Ils ont testé et approuvé</h2>
@@ -121,25 +270,87 @@
         <article class="temoignage">
           <div class="avatar">👑</div>
           <h3>Napoléon Bonaparte</h3>
-          <p class="contexte"><strong>Situation :</strong> Éviter une bataille</p>
-          <p class="citation">« Je suis vraiment désolé, j'ai un empêchement impérial que je ne peux pas déplacer. On se rattrape très vite, promis ! »</p>
+          <p class="contexte"><strong>Situation :</strong> Personne l'a vu pendant la bataille de Waterloo </p>
+          <p class="citation">« That is not my f*cking problem, I am english now, love the pudding btw. »</p>
         </article>
 
         <article class="temoignage">
           <div class="avatar">📜</div>
           <h3>Jules César</h3>
-          <p class="contexte"><strong>Situation :</strong> Annuler les Ides de Mars</p>
-          <p class="citation">« Alerte rouge : mon horoscope m'a mis en quarantaine et ma toge fait une crise existentielle. Ne cherchez pas à comprendre. »</p>
+          <p class="contexte"><strong>Situation :</strong> A séché la prise de la bastille</p>
+          <p class="citation">« Oula la prise de la Bastille ? On en est pas encore là, arrêtez de vous précipiter. Je dois refaire faire mes sandales. »</p>
         </article>
 
         <article class="temoignage">
           <div class="avatar">☀️</div>
-          <h3>Louis XIV</h3>
-          <p class="contexte"><strong>Situation :</strong> Refuser d'aller à une réunion à Versailles</p>
-          <p class="citation">« L'État c'est moi, mais mon lit c'est ma priorité. Ma batterie sociale est à 1 % aujourd'hui. »</p>
+          <h3>Louis XVI</h3>
+          <p class="contexte"><strong>Situation :</strong> S'en fout royalement de ses réunions diplomatiques</p>
+          <p class="citation">« Que ils veulent mon pain ces paysans, j'ai rdv avec mon pâtissier privé de toute façon. »</p>
+        </article>
+
+        <article class="temoignage">
+          <div class="avatar">🎨</div>
+          <h3>Léonard de Vinci</h3>
+          <p class="contexte"><strong>Situation :</strong> Est venu sans son tableau</p>
+          <p class="citation">« J'étais à court de réponse gratuite sur Chat GPT, nous ne pouvions pas finir notre oeuvre. Derien de votre compréhension. »</p>
         </article>
       </div>
-      <p class="mention">Citations imaginaires, inventées pour rire.</p>
+      <p class="mention">Citations réelles, c'est chat gpt qui l'a dit.</p>
+    </section>
+
+<!-- bloc avec le formulaire d'inscription avec ce qu'il y a écrit dedans : les titres, les options qu'on peut cocher -->
+    <section class="bloc" id="cours">
+      <h2>🎓 Apprends à mentir (mieux)</h2>
+      <p class="chapeau">Inscris-toi au cours « Excuses 101 » : bien inventer, bien raconter, bien assumer.</p>
+
+      <!-- la présentation du professeur -->
+      <div class="prof">
+        <div class="avatar">🎩</div>
+        <div>
+          <h3>Professeur Emmanuel Macron</h3>
+          <p>Presque dix ans de pratique appliquée.</p>
+        </div>
+      </div>
+
+      <!-- le formulaire : label = le texte de chaque champ, input = où on écrit, select = la liste déroulante -->
+      <form id="form-cours">
+        <div class="champs">
+          <input type="text" id="cours-prenom" placeholder="Ton prénom" required>
+          <input type="email" id="cours-email" placeholder="Ton email" required>
+        </div>
+<!-- toutes les options que l'on peut dérouler et comme c'est une option, on peut cliquer dessus -->
+        <div class="champs">
+          <select id="cours-niveau">
+            <option value="debutant">Niveau : Nul (j'ai 0 inspi et tout le monde me crame)</option>
+            <option value="intermediaire">Niveau : Nul à temps partiel (j'utilise claude pour penser à une excuse mais c'est nul)</option>
+            <option value="expert">Niveau : Pro max (je suis déclaré mort par la mairie de ma ville)</option>
+          </select>
+        </div>
+
+        <label class="complet">
+          <input type="checkbox" id="cours-promesse" required>
+          Je promets d'utiliser ces talents uniquement pour foutre le bordel 😇
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="principal">📝 Je m'inscris</button>
+        </div>
+      </form>
+
+      <p class="note" id="cours-message"></p>
+      <p class="mention">Formulaire non fictif: aucune donnée ne sera protégée ni non enregistrée.</p>
+
+      <script>
+        // Quand on envoie le formulaire : on empêche le rechargement de la page et on affiche un message
+        document.getElementById("form-cours").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var prenom = document.getElementById("cours-prenom").value.trim();
+          var niveau = document.getElementById("cours-niveau");
+          var texteNiveau = niveau.options[niveau.selectedIndex].text.replace("Niveau : ", "");
+          document.getElementById("cours-message").textContent =
+            "Bravo " + prenom + " ! Tu es inscrit(e) au cours (" + texteNiveau + "). Premier devoir : prépare une excuse pour ne pas venir.";
+        });
+      </script>
     </section>
   </main>
 
@@ -151,6 +362,8 @@
 
   <!-- toutes les excuses dispos dans le générateur d'excuses avec toutes les catégories d'excuses (enterrement, université, sérieuses,
    délirantes, émojis) -->
+   <!-- dessous y'a toutes les excuses dispos pour chaque catégorie et plusieurs possibilités pour introduire le message
+    le milieu avec les diff excuses et la fin pour terminer le messages -->
   <script>
     // ============ LES DONNÉES ============
     var categories = [
@@ -182,7 +395,7 @@
           "Mon état de santé ne me permet pas de voyager, je serai avec vous par la pensée toute la journée.",
           "Je ne pourrai pas être là physiquement, mais je ferai envoyer des fleurs en son souvenir.",
           "Une obligation que je n'ai pas pu déplacer m'en empêche, j'en suis profondément navré(e).",
-          "Les cérémonies sont difficiles pour moi, donc j'ai pas envie de venir."
+          "Les cérémonies sont difficiles pour moi, mais."
         ],
         delirantes: [
           "Mon GPS veut m'envoyer en Patagonie, je négocie avec lui.",
@@ -302,6 +515,7 @@
     };
 
     // Morceaux qui se combinent au hasard pour générer des excuses inédites
+    
     var morceaux = {
       serieuses: {
         debuts: ["Je suis vraiment désolé(e) :", "Malheureusement,", "Je m'en veux beaucoup, mais", "Navré(e) de te prévenir si tard :"],
